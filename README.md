@@ -15,3 +15,4 @@
 - [x] Информатика: работа №1 (`informatics/labs/src/lab1`)
 - [x] Информатика: работа №2 (`informatics/labs/src/lab2`)
 - [x] Программирование: работа №1 (`programming/lab1`)
+- [x] Программирование: работа №2 (`programming/lab2`)
