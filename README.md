@@ -13,3 +13,4 @@
 
 ## Прогресс выполнения
 - [x] Информатика: работа №1 (`informatics/labs/src/lab1`)
+- [x] Информатика: работа №2 (`informatics/labs/src/lab2`)
