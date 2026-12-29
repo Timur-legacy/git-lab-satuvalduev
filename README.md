@@ -16,3 +16,7 @@
 - [x] Информатика: работа №2 (`informatics/labs/src/lab2`)
 - [x] Программирование: работа №1 (`programming/lab1`)
 - [x] Программирование: работа №2 (`programming/lab2`)
+
+## Пройденные курсы
+- [Сертификат по курсу Git №1](certificates/cert_git_1.pdf)
+- [Сертификат по курсу Git №2](certificates/cert_git_2.pdf)
