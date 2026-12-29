@@ -8,3 +8,5 @@ for i in range(10):
     if p > 15:
         print('Группа', i + 1)
         k += 1
+
+print('Всего таких групп:', k)
