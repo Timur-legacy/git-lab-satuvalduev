@@ -19,7 +19,7 @@
 
 ## Пройденные курсы
 - [Сертификат по курсу Git №1](certificates/cert_git_1.pdf)
-- [Сертификат по курсу Git №2](certificates/cert_git_2.pdf)
+- [Сертификат по курсу Git №2](certificates/cert_git_2.png)
 
 ## Сайт проекта (GitHub Pages)
 - [Открыть страницу-визитку проекта](https://timur-legacy.github.io/git-lab-satuvalduev/)
